@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <defs>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 155) rotate(90) scale(145 245)">
+      <stop offset="0" stop-color="#B8FFE5" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#55E6C1" stop-opacity=".72"/>
+      <stop offset=".55" stop-color="#3677A8" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#3677A8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(570 112) rotate(60) scale(110 155)">
+      <stop stop-color="#F0FFF9" stop-opacity=".8"/>
+      <stop offset=".35" stop-color="#77F2CF" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#77F2CF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="360" y1="80" x2="830" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7FFE9" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#9FFFE1" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#75BDEB" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="330" y="-40" width="540" height="400" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <g opacity=".34" stroke="#9BEBD9" stroke-width="1">
+    <circle cx="600" cy="155" r="128" stroke-dasharray="2 12"/>
+    <circle cx="600" cy="155" r="164" stroke-dasharray="1 18" opacity=".5"/>
+  </g>
+  <g>
+    <ellipse cx="600" cy="160" rx="235" ry="118" stroke="url(#ring)" stroke-width="1.4" transform="rotate(-13 600 160)"/>
+    <ellipse cx="600" cy="160" rx="196" ry="94" stroke="url(#ring)" stroke-width="1" transform="rotate(18 600 160)" opacity=".7"/>
+  </g>
+  <g>
+    <ellipse cx="600" cy="155" rx="174" ry="128" fill="#4BE0B7" opacity=".16" filter="url(#blur)">
+      <animate attributeName="ry" values="120;137;120" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".12;.22;.12" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+    <g>
+      <circle cx="600" cy="155" r="132" fill="url(#orb)">
+        <animate attributeName="r" values="126;137;126" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="155" r="100" fill="url(#core)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <g fill="#D8FFF2">
+    <circle cx="393" cy="115" r="2" opacity=".65"/>
+    <circle cx="808" cy="198" r="1.8" opacity=".7"/>
+    <circle cx="745" cy="65" r="1.4" opacity=".55"/>
+    <circle cx="470" cy="247" r="1.5" opacity=".55"/>
+    <circle cx="856" cy="128" r="1.2" opacity=".45"/>
+  </g>
+  <text x="600" y="158" text-anchor="middle" fill="#F3FFF9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Craig ML Dsouza</text>
+  <text x="600" y="199" text-anchor="middle" fill="#B8D9D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="4">AI ENGINEERING  •  SYSTEMS  •  PRODUCTS</text>
+</svg>
