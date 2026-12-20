@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,45:203A43,100:2C5364&height=230&section=header&text=Craig%20ML%20Dsouza&fontSize=48&fontColor=F4FBF8&fontAlignY=36&desc=AI%20ENGINEERING%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20PRODUCTS&descSize=13&descAlignY=57&animation=twinkling" alt="Craig ML Dsouza animated banner" />
+<img width="100%" src="./assets/orb-hero.svg" alt="Craig ML Dsouza with an animated floating orb" />
 
 **I build the infrastructure that makes AI systems useful, connected, and dependable.**
 
@@ -117,19 +117,6 @@ A prompt engineering tool combining intent analysis, interactive refinement, and
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-### GitHub activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=CraigMLdsouza&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CraigMLdsouza&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=CraigMLdsouza&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CraigMLdsouza&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-
-</div>
 
 ### Current interests
 
