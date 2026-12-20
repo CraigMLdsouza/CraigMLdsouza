@@ -7,7 +7,7 @@
 </defs>
 <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
 <ellipse cx="850" cy="170" rx="440" ry="270" fill="url(#glow)"/>
-<g stroke="url(#line)" stroke-width="1.15" opacity=".78">
+<g stroke="url(#line)" stroke-width="1.15" opacity=".78"><animateTransform attributeName="transform" type="translate" values="0 0; 0 8; 0 0" dur="19s" repeatCount="indefinite"/>
 <g>
 <path d="M-80 48C82-20 176 102 328 70S548-8 694 45s245 90 392 14 220-40 270-12"/>
 <path d="M-90 65C72-3 166 119 318 87S538 9 684 62s245 90 392 14 220-40 270-12"/>
@@ -28,7 +28,7 @@
 <path d="M-90 339C66 276 157 376 310 350s228-77 365-36 244 75 385 23 218-37 270-8"/>
 </g>
 </g>
-<g stroke="#A5F3C5" stroke-width="1.1" opacity=".34" filter="url(#soft)">
+<g stroke="#A5F3C5" stroke-width="1.1" opacity=".34" filter="url(#soft)"><animateTransform attributeName="transform" type="translate" values="0 0; 10 -5; 0 0" dur="27s" repeatCount="indefinite"/>
 <path d="M710-40c-82 50-97 112-44 159s43 98-23 143-66 86-4 132"/>
 <path d="M742-40c-82 50-97 112-44 159s43 98-23 143-66 86-4 132"/>
 <path d="M774-40c-82 50-97 112-44 159s43 98-23 143-66 86-4 132"/>
