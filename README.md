@@ -1,85 +1,182 @@
 <div align="center">
 
-# Craig Michael Lawrence Dsouza
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111f,45:102b35,100:123f3b&text=CRAIG%20DSOUZA&fontColor=e8fff7&fontSize=54&fontAlignY=42&desc=AI%20ENGINEERING%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20PRODUCTS&descSize=14&descAlignY=63&animation=fadeIn" />
 
-### AI Engineer · Systems Builder · Founder at Vaiibu
+<a href="https://vaiibu.vercel.app"><img src="https://img.shields.io/badge/VAIIBU-Building%20AI%20products-9FE870?style=for-the-badge&labelColor=101820" /></a>
+<a href="https://github.com/CraigMLdsouza?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-1D3440?style=for-the-badge&labelColor=101820" /></a>
+<a href="https://www.linkedin.com/in/craig-ml-ds/"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-1D3440?style=for-the-badge&labelColor=101820" /></a>
 
-I build practical AI systems, agent infrastructure, and products that turn complex workflows into reliable software.
+<br/>
 
-[Website](https://vaiibu.vercel.app) · [GitHub](https://github.com/CraigMLdsouza) · [LinkedIn](https://www.linkedin.com/in/craig-ml-ds/) 
-
-![Profile views](https://komarev.com/ghpvc/?username=CraigMLdsouza&style=flat&color=0A7EA4)
-![Followers](https://img.shields.io/github/followers/CraigMLdsouza?style=flat&color=0A7EA4)
-![Stars](https://img.shields.io/github/stars/CraigMLdsouza?style=flat&color=0A7EA4)
+**I build the infrastructure that makes AI systems useful, connected, and dependable.**
 
 </div>
 
 ---
 
-## About
+## / 01 — The work
 
-I'm a computer engineer focused on **AI engineering, agentic systems, and developer infrastructure**. I enjoy working across the stack, from model integrations and orchestration to APIs, backend systems, and product interfaces.
+I'm a computer engineer and product builder working at the intersection of **AI systems, developer infrastructure, and software products**.
 
-- Building **Vaiibu**, a studio for practical software and AI products.
-- Developing **Plumber**, an AI control plane for governing agent pipelines, tools, and execution.
-- Exploring MCP, tool discovery, agent identity, workflow automation, and reliable AI integrations.
-- Preparing for a **Master of Artificial Intelligence at Monash University**.
+My current focus is the engineering behind capable AI agents: how they discover tools, establish identity, receive authorization, execute workflows, and remain predictable in production.
 
-## What I'm building
+I like working close to the systems layer, but I care just as much about the product people experience.
 
-| Project | Focus |
-| --- | --- |
-| **Plumber** | An AI control plane for policy enforcement, tool governance, and reliable agent execution. |
-| **Limekey** | Identity and authentication foundations for AI agents and connected tools. |
-| **Orca** | A business workspace bringing communication, operations, and team workflows together. |
-| **WA-CRM** | A multi-tenant CRM and appointment workflow for service businesses. |
+- **Building:** AI infrastructure and products at [Vaiibu](https://vaiibu.vercel.app).
+- **Exploring:** agent runtimes, MCP, tool discovery, authorization, orchestration, and workflow automation.
+- **Studying:** Master of Artificial Intelligence at Monash University (2027 intake).
 
-Explore my repositories for the latest work and experiments.
+## / 02 — Selected builds
 
-## Tech stack
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+### <a href="https://github.com/CraigMLdsouza/plumber">Plumber</a>
 
-**AI / ML**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-8A2BE2?style=flat-square)
+**Deterministic governance for AI workflows.**
 
-**Backend / Infrastructure**  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+A Rust governance proxy and Python SDK that sit between models, agents, tools, and downstream systems. Contracts, policy enforcement, approval gates, and auditable execution.
 
-## GitHub activity
+RUST · PYTHON · AI INFRASTRUCTURE
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/CraigMLdsouza/limekey">Limekey</a>
+
+**Authorization for AI agents.**
+
+A zero-trust authorization gateway that evaluates whether an agent, acting for a user, can execute a specific tool call with specific arguments.
+
+IDENTITY · OAUTH · MCP · SECURITY
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/CraigMLdsouza/FAIA">FAIA</a>
+
+**Find the right tool, not another agent.**
+
+An agent-first discovery service for searching tools, MCP servers, providers, and capabilities, with local tool metadata registration.
+
+PYTHON · MCP · DISCOVERY
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/CraigMLdsouza/Orca">Orca</a>
+
+**A workspace for how teams operate.**
+
+A business platform concept bringing team communication, voice rooms, operational workflows, and shared visibility into one place.
+
+PRODUCT · REAL-TIME · WORKFLOWS
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/CraigMLdsouza/OpenAgent">OpenAgent</a>
+
+**Research that goes beyond model memory.**
+
+A multi-step research agent that gathers external data, extracts signals, and produces structured insights.
+
+AGENTS · RESEARCH · LLMS
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/CraigMLdsouza/degrapher">depgraph</a>
+
+**Understand a codebase before changing it.**
+
+A static Python dependency analyzer that maps imports, symbols, cycles, and change impact without executing the application.
+
+PYTHON · AST · DEVELOPER TOOLS
+
+</td>
+</tr>
+</table>
+
+## / 03 — Engineering toolkit
+
+<table>
+<tr>
+<td valign="top" width="25%">
+
+**Languages**
+
+</td>
+<td>
+
+![Rust](https://img.shields.io/badge/Rust-111827?style=flat-square&logo=rust)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python)
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript)
+![Solidity](https://img.shields.io/badge/Solidity-111827?style=flat-square&logo=solidity)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**AI / ML**
+
+</td>
+<td>
+
+![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=flat-square&logo=pytorch)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-111827?style=flat-square&logo=huggingface)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-111827?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Systems**
+
+</td>
+<td>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql)
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker)
+![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux)
+![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs)
+![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel)
+
+</td>
+</tr>
+</table>
+
+## / 04 — On my mind
+
+- Making agent-to-tool interactions secure by design.
+- Building reliable, observable systems around non-deterministic models.
+- Making integrations and automation feel native, not bolted on.
+- Turning useful infrastructure into products developers actually want to use.
+
+## / 05 — Elsewhere
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=CraigMLdsouza&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CraigMLdsouza&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<a href="https://vaiibu.vercel.app">VAIIBU</a> &nbsp; · &nbsp;
+<a href="https://github.com/CraigMLdsouza">GITHUB</a> &nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/craig-ml-ds/">LINKEDIN</a>
 
-<img src="https://streak-stats.demolab.com?user=CraigMLdsouza&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+<br/><br/>
 
-</div>
+<img src="https://komarev.com/ghpvc/?username=CraigMLdsouza&style=flat&color=9FE870&label=PROFILE+VIEWS" />
 
-## Connect
+<br/>
 
-I'm interested in AI infrastructure, agent systems, developer tools, and ambitious product ideas.
+<sub>Build deliberately. Make it useful. Make it hold up.</sub>
 
-- **Website:** [vaiibu.vercel.app](https://vaiibu.vercel.app)
-- **LinkedIn:** [linkedin.com/in/craig-ml-ds](https://www.linkedin.com/in/craig-ml-ds/)
-- **Email:** [91xfdg@gmail.com](mailto:91xfdg@gmail.com)
-
----
-
-<div align="center">
-  <i>Building systems that make intelligent software useful, reliable, and accessible.</i>
 </div>
